@@ -1,0 +1,101 @@
+drug,condition,severity,reason
+Ibuprofen,Chronic Kidney Disease Stage 4,major,NSAIDs can precipitate acute kidney injury
+Naproxen,Chronic Kidney Disease Stage 4,major,NSAIDs can precipitate acute kidney injury
+Ibuprofen,Heart Failure,major,fluid retention and decompensation
+Naproxen,Heart Failure,major,fluid retention and decompensation
+Ibuprofen,Peptic Ulcer Disease,major,risk of GI bleeding and ulcer recurrence
+Naproxen,Peptic Ulcer Disease,major,risk of GI bleeding and ulcer recurrence
+Aspirin,Peptic Ulcer Disease,major,risk of GI bleeding and ulcer recurrence
+Metformin,Chronic Kidney Disease Stage 4,major,risk of lactic acidosis at very low eGFR
+Spironolactone,Chronic Kidney Disease Stage 4,major,risk of severe hyperkalemia
+Propranolol,Asthma,major,non-selective beta-blockade can trigger bronchospasm
+Erythromycin,Long QT Syndrome,major,QT prolongation and torsades risk
+Aspirin,Intracranial Hemorrhage,major,increased bleeding risk
+Diclofenac,Coronary Artery Disease,major,increased cardiovascular thrombotic risk
+Prednisone,Osteoporosis,moderate,reduces bone density
+Hydrochlorothiazide,Gout,moderate,raises uric acid and can precipitate gout
+Glipizide,Cirrhosis,moderate,increased risk of hypoglycemia
+Dapagliflozin,Urinary Tract Infection,moderate,increased risk of urinary and genital infections
+Naproxen,Cirrhosis,major,increased bleeding risk
+Rosuvastatin,Chronic Kidney Disease Stage 4,moderate,drug accumulation in renal impairment
+Aspirin,Asthma,moderate,may trigger NSAID-exacerbated respiratory disease
+Levofloxacin,Epilepsy,moderate,lowers seizure threshold
+Famotidine,Chronic Kidney Disease Stage 4,moderate,drug accumulation in renal impairment
+Venlafaxine,Hypertension,moderate,can raise blood pressure
+Ibuprofen,Asthma,moderate,may trigger NSAID-exacerbated respiratory disease
+Quetiapine,Dementia,major,increased mortality in elderly patients with dementia
+Diazepam,COPD,major,respiratory depression
+Ketorolac,Chronic Kidney Disease Stage 4,major,NSAIDs can precipitate acute kidney injury
+Gabapentin,Chronic Kidney Disease Stage 4,moderate,drug accumulation in renal impairment
+Apixaban,Cirrhosis,major,increased bleeding risk
+Empagliflozin,Urinary Tract Infection,moderate,increased risk of urinary and genital infections
+Glipizide,Chronic Kidney Disease Stage 4,moderate,increased risk of hypoglycemia
+Tramadol,Chronic Kidney Disease Stage 4,moderate,drug accumulation in renal impairment
+Olanzapine,Type 2 Diabetes,moderate,causes hyperglycemia
+Rivaroxaban,Chronic Kidney Disease Stage 4,major,drug accumulation in renal impairment
+Citalopram,Long QT Syndrome,major,QT prolongation and torsades risk
+Empagliflozin,Chronic Kidney Disease Stage 4,moderate,reduced efficacy at low eGFR
+Dexamethasone,Type 2 Diabetes,moderate,causes hyperglycemia
+Ciprofloxacin,Long QT Syndrome,moderate,QT prolongation and torsades risk
+Acyclovir,Chronic Kidney Disease Stage 4,moderate,drug accumulation in renal impairment
+Levothyroxine,Hyperthyroidism,major,can precipitate thyrotoxicosis
+Digoxin,Chronic Kidney Disease Stage 4,moderate,drug accumulation in renal impairment
+Simvastatin,Cirrhosis,major,hepatotoxicity risk in impaired liver function
+Diazepam,Cirrhosis,moderate,prolonged sedation with impaired hepatic metabolism
+Rivaroxaban,Cirrhosis,major,increased bleeding risk
+Atorvastatin,Cirrhosis,major,hepatotoxicity risk in impaired liver function
+Diclofenac,Chronic Kidney Disease Stage 4,major,NSAIDs can precipitate acute kidney injury
+Metoprolol,Asthma,moderate,beta-blockade can trigger bronchospasm
+Warfarin,Cirrhosis,major,increased bleeding risk
+Captopril,Chronic Kidney Disease Stage 4,moderate,risk of hyperkalemia
+Ciprofloxacin,Epilepsy,moderate,lowers seizure threshold
+Carvedilol,Asthma,major,beta-blockade can trigger bronchospasm
+Ticagrelor,Intracranial Hemorrhage,major,increased bleeding risk
+Carbamazepine,Cirrhosis,moderate,hepatotoxicity risk in impaired liver function
+Alendronate,Peptic Ulcer Disease,moderate,esophageal irritation
+Ticagrelor,Peptic Ulcer Disease,moderate,increased bleeding risk
+Diltiazem,Heart Failure,major,negative inotropic effect worsens heart failure
+Naproxen,Asthma,moderate,may trigger NSAID-exacerbated respiratory disease
+Valsartan,Chronic Kidney Disease Stage 4,moderate,risk of hyperkalemia
+Losartan,Chronic Kidney Disease Stage 4,moderate,risk of hyperkalemia
+Liraglutide,Pancreatitis,major,risk of pancreatitis
+Ketorolac,Peptic Ulcer Disease,major,risk of GI bleeding and ulcer recurrence
+Morphine,COPD,major,respiratory depression
+Ibuprofen,Intracranial Hemorrhage,major,increased bleeding risk
+Risperidone,Dementia,major,increased mortality in elderly patients with dementia
+Celecoxib,Coronary Artery Disease,major,increased cardiovascular thrombotic risk
+Furosemide,Gout,moderate,raises uric acid and can precipitate gout
+Olmesartan,Chronic Kidney Disease Stage 4,moderate,risk of hyperkalemia
+Chlorthalidone,Gout,moderate,raises uric acid and can precipitate gout
+Quetiapine,Long QT Syndrome,moderate,QT prolongation and torsades risk
+Escitalopram,Long QT Syndrome,major,QT prolongation and torsades risk
+Apixaban,Chronic Kidney Disease Stage 4,moderate,drug accumulation in renal impairment
+Diclofenac,Peptic Ulcer Disease,major,risk of GI bleeding and ulcer recurrence
+Ramipril,Chronic Kidney Disease Stage 4,moderate,risk of hyperkalemia
+Levetiracetam,Chronic Kidney Disease Stage 4,moderate,drug accumulation in renal impairment
+Nifedipine,Heart Failure,moderate,negative inotropic effect worsens heart failure
+Atenolol,Asthma,moderate,beta-blockade can trigger bronchospasm
+Prednisone,Type 2 Diabetes,moderate,causes hyperglycemia
+Alprazolam,COPD,moderate,respiratory depression
+Ketorolac,Heart Failure,major,fluid retention and decompensation
+Metformin,Cirrhosis,major,risk of lactic acidosis
+Pravastatin,Cirrhosis,major,hepatotoxicity risk in impaired liver function
+Clopidogrel,Intracranial Hemorrhage,major,increased bleeding risk
+Chlorthalidone,Chronic Kidney Disease Stage 4,moderate,reduced efficacy at low eGFR
+Carvedilol,COPD,moderate,beta-blockade can trigger bronchospasm
+Oxycodone,Cirrhosis,moderate,prolonged sedation with impaired hepatic metabolism
+Morphine,Chronic Kidney Disease Stage 4,major,drug accumulation in renal impairment
+Propranolol,COPD,moderate,beta-blockade can trigger bronchospasm
+Olanzapine,Dementia,major,increased mortality in elderly patients with dementia
+Lorazepam,COPD,moderate,respiratory depression
+Oxycodone,COPD,major,respiratory depression
+Bumetanide,Gout,moderate,raises uric acid and can precipitate gout
+Hydrocodone,COPD,moderate,respiratory depression
+Semaglutide,Pancreatitis,major,risk of pancreatitis
+Amitriptyline,Benign Prostatic Hyperplasia,moderate,anticholinergic urinary retention
+Hydrochlorothiazide,Chronic Kidney Disease Stage 4,moderate,reduced efficacy at low eGFR
+Amitriptyline,Atrial Fibrillation,moderate,pro-arrhythmic effect
+Amiodarone,Hyperthyroidism,major,can precipitate thyrotoxicosis
+Enalapril,Chronic Kidney Disease Stage 4,moderate,risk of hyperkalemia
+Amiodarone,Cirrhosis,major,hepatotoxicity risk in impaired liver function
+Bisoprolol,Asthma,moderate,beta-blockade can trigger bronchospasm

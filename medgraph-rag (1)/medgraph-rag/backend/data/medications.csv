@@ -1,0 +1,271 @@
+patient_id,drug,dose,frequency,start,end,reason_stopped
+P001,Lisinopril,10 mg,daily,2018-03-01,,
+P001,Insulin Glargine,20 units,nightly,2024-06-15,,
+P001,Atorvastatin,20 mg,nightly,2019-01-10,,
+P001,Metformin,1000 mg,twice daily,2016-02-10,2024-05-20,eGFR decline (CKD stage 4)
+P002,Warfarin,5 mg,daily,2019-12-01,,
+P002,Furosemide,40 mg,daily,2021-02-20,,
+P002,Lisinopril,5 mg,daily,2021-02-20,,
+P002,Aspirin,81 mg,daily,2019-12-01,2025-02-01,stopped due to bleeding risk with warfarin
+P003,Sertraline,50 mg,daily,2023-09-01,,
+P003,Albuterol,90 mcg,as needed,2012-06-15,,
+P003,Azithromycin,500 mg,once,2025-03-01,2025-03-05,course completed
+P004,Clopidogrel,75 mg,daily,2023-04-02,,
+P004,Atorvastatin,40 mg,nightly,2018-08-01,,
+P004,Metformin,500 mg,twice daily,2020-10-20,,
+P004,Aspirin,81 mg,daily,2023-04-02,,
+P004,Omeprazole,20 mg,daily,2023-04-02,2025-06-30,course completed
+P005,Chlorthalidone,25 mg,daily,2025-08-09,,
+P006,Simvastatin,20 mg,nightly,2024-10-21,,
+P006,Salmeterol,50 mcg,twice daily,2021-02-16,2021-08-24,dose change
+P006,Hydrochlorothiazide,25 mg,daily,2013-03-19,,
+P007,Gabapentin,300 mg,three times daily,2020-10-03,,
+P007,Cephalexin,500 mg,four times daily,2025-02-14,2025-02-23,course completed
+P008,Metoprolol,50 mg,twice daily,2017-07-09,,
+P008,Quetiapine,100 mg,nightly,2021-05-27,,
+P009,Albuterol,90 mcg,as needed,2023-05-07,,
+P009,Acyclovir,800 mg,five times daily,2025-07-30,2025-08-07,course completed
+P010,Dapagliflozin,10 mg,daily,2023-05-03,,
+P010,Amlodipine,5 mg,daily,2018-03-16,2019-05-21,switched to alternative therapy
+P011,Liraglutide,1.2 mg,daily,2012-07-22,2013-09-25,patient request
+P011,Doxycycline,100 mg,twice daily,2025-07-27,2025-08-05,course completed
+P012,Atorvastatin,20 mg,nightly,2012-11-09,2014-04-27,no longer indicated
+P012,Metoprolol,50 mg,twice daily,2021-10-14,,
+P013,Methylprednisolone,8 mg,daily,2024-06-07,2025-10-31,patient request
+P013,Metoprolol,50 mg,twice daily,2015-11-26,,
+P013,Oseltamivir,75 mg,twice daily,2024-05-07,2024-05-18,course completed
+P013,Fluconazole,150 mg,once,2024-11-03,2024-11-12,course completed
+P014,Carvedilol,12.5 mg,twice daily,2022-11-21,,
+P015,Ticagrelor,90 mg,twice daily,2018-03-29,,
+P015,Liraglutide,1.2 mg,daily,2013-11-01,,
+P015,Cephalexin,500 mg,four times daily,2024-12-01,2024-12-11,course completed
+P016,Liraglutide,1.2 mg,daily,2020-11-23,,
+P016,Empagliflozin,10 mg,daily,2014-04-14,,
+P016,Diazepam,5 mg,as needed,2014-09-18,,
+P016,Acyclovir,800 mg,five times daily,2024-04-27,2024-05-07,course completed
+P016,Fluconazole,150 mg,once,2024-06-16,2024-06-26,course completed
+P017,Albuterol,90 mcg,as needed,2019-12-16,,
+P017,Rosuvastatin,10 mg,daily,2024-06-19,2025-10-31,switched to alternative therapy
+P017,Sulfamethoxazole,800 mg,twice daily,2025-04-20,2025-04-28,course completed
+P018,Ibuprofen,400 mg,three times daily,2017-03-03,2017-12-15,no longer indicated
+P018,Venlafaxine,75 mg,daily,2016-02-25,2018-06-20,patient request
+P018,Fluconazole,150 mg,once,2025-07-17,2025-07-31,course completed
+P019,Albuterol,90 mcg,as needed,2013-02-24,,
+P020,Insulin Detemir,18 units,nightly,2021-08-13,,
+P020,Acyclovir,800 mg,five times daily,2025-09-02,2025-09-16,course completed
+P021,Lorazepam,1 mg,as needed,2013-05-03,2014-06-11,poor tolerance
+P022,Levothyroxine,75 mcg,daily,2018-01-16,,
+P023,Olmesartan,20 mg,daily,2014-08-07,,
+P023,Atorvastatin,20 mg,nightly,2024-03-02,,
+P023,Fluconazole,150 mg,once,2025-02-14,2025-02-22,course completed
+P024,Levetiracetam,500 mg,twice daily,2015-06-15,,
+P025,Chlorthalidone,25 mg,daily,2020-06-17,,
+P025,Losartan,50 mg,daily,2017-05-10,,
+P025,Oxycodone,5 mg,as needed,2012-12-23,,
+P025,Liraglutide,1.2 mg,daily,2020-08-28,,
+P025,Atorvastatin,20 mg,nightly,2023-02-09,,
+P025,Doxycycline,100 mg,twice daily,2025-08-24,2025-09-06,course completed
+P026,Semaglutide,0.5 mg,weekly,2018-06-12,,
+P026,Loratadine,10 mg,daily,2014-03-17,,
+P026,Doxycycline,100 mg,twice daily,2025-07-08,2025-07-20,course completed
+P027,Naproxen,500 mg,twice daily,2013-08-28,,
+P027,Liraglutide,1.2 mg,daily,2017-08-10,,
+P027,Insulin Glargine,20 units,nightly,2022-11-02,2024-02-25,poor tolerance
+P027,Rosuvastatin,10 mg,daily,2018-08-15,2020-09-17,patient request
+P027,Ciprofloxacin,500 mg,twice daily,2025-04-17,2025-04-22,course completed
+P027,Doxycycline,100 mg,twice daily,2024-09-17,2024-10-01,course completed
+P028,Furosemide,40 mg,daily,2024-03-20,,
+P029,Atorvastatin,20 mg,nightly,2022-09-06,,
+P029,Metoprolol,50 mg,twice daily,2023-04-20,,
+P029,Digoxin,0.125 mg,daily,2018-10-06,,
+P030,Morphine,15 mg,as needed,2021-07-28,,
+P030,Semaglutide,0.5 mg,weekly,2013-07-03,2013-12-27,side effects
+P030,Amoxicillin,500 mg,three times daily,2024-08-21,2024-08-27,course completed
+P031,Atorvastatin,20 mg,nightly,2025-08-28,,
+P031,Oseltamivir,75 mg,twice daily,2024-10-12,2024-10-17,course completed
+P031,Ceftriaxone,1 g,daily,2025-08-10,2025-08-19,course completed
+P032,Sulfamethoxazole,800 mg,twice daily,2025-01-13,2025-01-20,course completed
+P033,Fluoxetine,20 mg,daily,2015-01-29,,
+P033,Naproxen,500 mg,twice daily,2012-03-04,,
+P033,Acyclovir,800 mg,five times daily,2024-02-26,2024-03-04,course completed
+P034,Ibuprofen,400 mg,three times daily,2015-11-08,,
+P034,Fluconazole,150 mg,once,2025-03-03,2025-03-13,course completed
+P035,Metoprolol,50 mg,twice daily,2024-08-23,,
+P035,Diclofenac,50 mg,twice daily,2019-02-02,2019-07-11,patient request
+P035,Dapagliflozin,10 mg,daily,2025-04-06,2025-10-31,poor tolerance
+P036,Metoprolol,50 mg,twice daily,2020-05-12,,
+P036,Aspirin,81 mg,daily,2019-07-04,2020-01-06,poor tolerance
+P036,Atorvastatin,20 mg,nightly,2017-08-26,,
+P037,Apixaban,5 mg,twice daily,2015-08-22,2017-10-29,poor tolerance
+P037,Lorazepam,1 mg,as needed,2021-10-25,2023-01-31,dose change
+P037,Minocycline,100 mg,twice daily,2025-06-23,2025-07-05,course completed
+P037,Acyclovir,800 mg,five times daily,2024-02-08,2024-02-21,course completed
+P038,Amlodipine,5 mg,daily,2014-01-21,,
+P038,Doxycycline,100 mg,twice daily,2024-10-18,2024-10-30,course completed
+P038,Levofloxacin,750 mg,daily,2024-03-26,2024-03-31,course completed
+P039,Glimepiride,2 mg,daily,2024-04-22,,
+P039,Insulin Glargine,20 units,nightly,2014-06-29,,
+P040,Prednisone,10 mg,daily,2020-01-04,,
+P040,Atenolol,50 mg,daily,2014-04-29,,
+P040,Olmesartan,20 mg,daily,2014-12-28,2016-10-07,no longer indicated
+P040,Doxycycline,100 mg,twice daily,2025-07-21,2025-08-02,course completed
+P040,Acyclovir,800 mg,five times daily,2024-01-21,2024-01-28,course completed
+P041,Amlodipine,5 mg,daily,2020-12-20,,
+P041,Oseltamivir,75 mg,twice daily,2024-02-18,2024-02-28,course completed
+P042,Prednisone,10 mg,daily,2018-02-27,,
+P042,Fluconazole,150 mg,once,2024-06-19,2024-06-25,course completed
+P042,Amoxicillin,500 mg,three times daily,2025-03-30,2025-04-09,course completed
+P043,Ibuprofen,400 mg,three times daily,2023-08-12,,
+P043,Levothyroxine,75 mcg,daily,2017-11-02,,
+P043,Prednisone,10 mg,daily,2023-01-06,,
+P043,Oseltamivir,75 mg,twice daily,2024-11-17,2024-11-23,course completed
+P043,Amoxicillin,500 mg,three times daily,2024-10-12,2024-10-19,course completed
+P044,Acyclovir,800 mg,five times daily,2024-08-17,2024-08-25,course completed
+P045,Alendronate,70 mg,weekly,2014-11-23,,
+P045,Azithromycin,500 mg,once,2024-11-20,2024-11-26,course completed
+P045,Ciprofloxacin,500 mg,twice daily,2024-03-16,2024-03-25,course completed
+P046,Carbamazepine,200 mg,twice daily,2012-09-05,,
+P046,Alprazolam,0.5 mg,as needed,2018-10-10,,
+P046,Dapagliflozin,10 mg,daily,2022-03-04,2022-08-02,switched to alternative therapy
+P046,Amoxicillin,500 mg,three times daily,2024-03-24,2024-04-04,course completed
+P046,Minocycline,100 mg,twice daily,2024-02-16,2024-02-28,course completed
+P047,Insulin Glargine,20 units,nightly,2023-05-03,,
+P047,Lisinopril,10 mg,daily,2013-02-18,,
+P047,Atenolol,50 mg,daily,2018-05-29,,
+P047,Furosemide,40 mg,daily,2015-01-02,,
+P047,Lorazepam,1 mg,as needed,2020-03-16,2020-08-05,poor tolerance
+P048,Metoprolol,50 mg,twice daily,2018-09-17,,
+P048,Chlorthalidone,25 mg,daily,2023-12-09,,
+P048,Famotidine,20 mg,twice daily,2012-05-16,,
+P049,Duloxetine,60 mg,daily,2019-01-13,,
+P050,Albuterol,90 mcg,as needed,2017-07-12,,
+P050,Acyclovir,800 mg,five times daily,2024-12-16,2024-12-24,course completed
+P051,Bumetanide,1 mg,daily,2016-07-13,,
+P052,Metformin,500 mg,twice daily,2015-12-05,,
+P052,Atorvastatin,20 mg,nightly,2020-11-26,,
+P052,Oseltamivir,75 mg,twice daily,2024-03-01,2024-03-10,course completed
+P053,Dapagliflozin,10 mg,daily,2020-08-08,,
+P053,Semaglutide,0.5 mg,weekly,2018-10-09,,
+P053,Oseltamivir,75 mg,twice daily,2025-02-14,2025-02-23,course completed
+P053,Amoxicillin,500 mg,three times daily,2024-04-07,2024-04-15,course completed
+P054,Aspirin,81 mg,daily,2019-02-18,,
+P055,Liraglutide,1.2 mg,daily,2017-04-24,,
+P055,Losartan,50 mg,daily,2021-04-10,,
+P055,Ramipril,5 mg,daily,2021-07-31,,
+P056,Olanzapine,10 mg,nightly,2013-10-09,,
+P056,Atorvastatin,20 mg,nightly,2024-01-05,,
+P056,Salmeterol,50 mcg,twice daily,2020-06-16,,
+P056,Cephalexin,500 mg,four times daily,2025-07-24,2025-07-29,course completed
+P056,Doxycycline,100 mg,twice daily,2025-06-26,2025-07-04,course completed
+P057,Metoprolol,50 mg,twice daily,2019-03-08,,
+P057,Oseltamivir,75 mg,twice daily,2025-01-24,2025-02-03,course completed
+P057,Minocycline,100 mg,twice daily,2025-04-22,2025-04-27,course completed
+P058,Aspirin,81 mg,daily,2013-04-26,,
+P058,Rivaroxaban,20 mg,daily,2013-02-01,,
+P058,Pantoprazole,40 mg,daily,2013-07-10,,
+P058,Venlafaxine,75 mg,daily,2022-03-24,,
+P059,Cetirizine,10 mg,daily,2020-05-14,,
+P059,Naproxen,500 mg,twice daily,2017-01-24,,
+P059,Gabapentin,300 mg,three times daily,2012-09-16,2014-01-07,patient request
+P059,Cephalexin,500 mg,four times daily,2024-07-15,2024-07-27,course completed
+P059,Doxycycline,100 mg,twice daily,2025-06-23,2025-06-28,course completed
+P060,Carvedilol,12.5 mg,twice daily,2023-07-13,,
+P061,Pravastatin,40 mg,nightly,2019-05-23,,
+P062,Amlodipine,5 mg,daily,2023-03-14,2024-04-17,switched to alternative therapy
+P062,Simvastatin,20 mg,nightly,2021-06-28,,
+P062,Warfarin,5 mg,daily,2022-09-30,,
+P062,Minocycline,100 mg,twice daily,2024-10-25,2024-11-07,course completed
+P063,Escitalopram,10 mg,daily,2013-12-04,2016-03-20,switched to alternative therapy
+P063,Prednisone,10 mg,daily,2022-03-19,,
+P064,Methylprednisolone,8 mg,daily,2017-03-14,,
+P064,Liraglutide,1.2 mg,daily,2020-11-14,2022-11-02,switched to alternative therapy
+P065,Clarithromycin,500 mg,twice daily,2024-12-26,2025-01-02,course completed
+P065,Oseltamivir,75 mg,twice daily,2025-04-13,2025-04-19,course completed
+P066,Semaglutide,0.5 mg,weekly,2018-07-20,2019-06-05,poor tolerance
+P066,Escitalopram,10 mg,daily,2024-09-07,,
+P066,Amoxicillin,500 mg,three times daily,2025-05-18,2025-05-31,course completed
+P067,Metoprolol,50 mg,twice daily,2015-09-21,,
+P068,Famotidine,20 mg,twice daily,2020-10-22,,
+P069,Escitalopram,10 mg,daily,2020-01-13,,
+P070,Famotidine,20 mg,twice daily,2016-07-15,,
+P070,Levofloxacin,750 mg,daily,2024-05-07,2024-05-16,course completed
+P071,Pravastatin,40 mg,nightly,2012-03-17,2013-06-01,side effects
+P071,Pantoprazole,40 mg,daily,2022-09-18,2024-01-13,side effects
+P072,Levothyroxine,75 mcg,daily,2013-12-11,,
+P072,Oseltamivir,75 mg,twice daily,2024-08-06,2024-08-12,course completed
+P073,Omeprazole,20 mg,daily,2020-02-06,,
+P073,Montelukast,10 mg,nightly,2021-06-09,,
+P073,Cephalexin,500 mg,four times daily,2024-04-25,2024-05-07,course completed
+P074,Diazepam,5 mg,as needed,2015-06-04,,
+P074,Tramadol,50 mg,as needed,2016-07-22,,
+P074,Fluconazole,150 mg,once,2025-02-15,2025-02-28,course completed
+P075,Naproxen,500 mg,twice daily,2018-01-10,,
+P075,Tramadol,50 mg,as needed,2019-07-07,,
+P075,Insulin Detemir,18 units,nightly,2013-09-23,,
+P075,Metformin,500 mg,twice daily,2023-03-16,,
+P076,Sitagliptin,100 mg,daily,2014-09-05,,
+P076,Sulfamethoxazole,800 mg,twice daily,2024-11-25,2024-12-03,course completed
+P077,Esomeprazole,40 mg,daily,2012-03-19,,
+P078,Lorazepam,1 mg,as needed,2013-09-05,,
+P078,Alendronate,70 mg,weekly,2017-04-23,,
+P079,Glipizide,5 mg,daily,2014-01-10,2016-03-12,no longer indicated
+P079,Metformin,500 mg,twice daily,2016-10-27,,
+P079,Atorvastatin,20 mg,nightly,2017-07-26,,
+P079,Amoxicillin,500 mg,three times daily,2025-07-02,2025-07-15,course completed
+P080,Diclofenac,50 mg,twice daily,2014-11-21,2016-01-24,side effects
+P081,Levothyroxine,75 mcg,daily,2020-07-30,,
+P081,Tramadol,50 mg,as needed,2022-11-14,,
+P081,Duloxetine,60 mg,daily,2020-09-16,,
+P081,Sulfamethoxazole,800 mg,twice daily,2025-03-05,2025-03-15,course completed
+P082,Olmesartan,20 mg,daily,2025-04-08,2025-10-31,dose change
+P082,Ramipril,5 mg,daily,2024-08-17,,
+P082,Minocycline,100 mg,twice daily,2024-12-29,2025-01-11,course completed
+P082,Amoxicillin,500 mg,three times daily,2024-06-26,2024-07-03,course completed
+P083,Cetirizine,10 mg,daily,2021-10-18,,
+P083,Amoxicillin,500 mg,three times daily,2025-01-17,2025-01-24,course completed
+P084,Omeprazole,20 mg,daily,2023-02-16,2025-06-18,side effects
+P085,Pravastatin,40 mg,nightly,2024-12-18,,
+P085,Enalapril,10 mg,twice daily,2012-09-30,,
+P085,Glimepiride,2 mg,daily,2020-06-02,2020-11-15,poor tolerance
+P086,Glimepiride,2 mg,daily,2018-07-18,,
+P086,Empagliflozin,10 mg,daily,2018-12-01,,
+P087,Ciprofloxacin,500 mg,twice daily,2024-03-03,2024-03-12,course completed
+P087,Acyclovir,800 mg,five times daily,2025-01-31,2025-02-11,course completed
+P088,Clopidogrel,75 mg,daily,2025-03-06,,
+P088,Acyclovir,800 mg,five times daily,2025-02-10,2025-02-16,course completed
+P089,Escitalopram,10 mg,daily,2018-01-09,,
+P089,Celecoxib,200 mg,daily,2018-12-22,,
+P089,Cephalexin,500 mg,four times daily,2024-05-27,2024-06-02,course completed
+P090,Amitriptyline,25 mg,nightly,2016-07-02,,
+P090,Olanzapine,10 mg,nightly,2013-02-18,,
+P090,Doxycycline,100 mg,twice daily,2024-03-08,2024-03-17,course completed
+P090,Cephalexin,500 mg,four times daily,2024-11-14,2024-11-26,course completed
+P091,Omeprazole,20 mg,daily,2022-08-19,,
+P091,Ibuprofen,400 mg,three times daily,2017-01-07,,
+P091,Rosuvastatin,10 mg,daily,2018-03-05,,
+P091,Minocycline,100 mg,twice daily,2024-08-14,2024-08-24,course completed
+P091,Ciprofloxacin,500 mg,twice daily,2024-08-18,2024-08-27,course completed
+P092,Liraglutide,1.2 mg,daily,2019-03-03,,
+P093,Duloxetine,60 mg,daily,2017-10-19,,
+P093,Metoprolol,50 mg,twice daily,2019-07-12,,
+P093,Doxycycline,100 mg,twice daily,2024-06-23,2024-07-03,course completed
+P094,Naproxen,500 mg,twice daily,2019-09-08,,
+P094,Doxycycline,100 mg,twice daily,2025-01-25,2025-02-06,course completed
+P094,Fluconazole,150 mg,once,2025-06-26,2025-07-06,course completed
+P095,Pravastatin,40 mg,nightly,2021-08-15,,
+P095,Minocycline,100 mg,twice daily,2025-05-16,2025-05-21,course completed
+P095,Sulfamethoxazole,800 mg,twice daily,2024-03-31,2024-04-13,course completed
+P096,Amlodipine,5 mg,daily,2012-06-05,,
+P096,Escitalopram,10 mg,daily,2016-09-26,,
+P096,Fluconazole,150 mg,once,2024-05-17,2024-05-23,course completed
+P097,Naproxen,500 mg,twice daily,2023-09-02,,
+P097,Clopidogrel,75 mg,daily,2023-06-22,,
+P097,Oseltamivir,75 mg,twice daily,2024-06-05,2024-06-14,course completed
+P097,Penicillin V,500 mg,four times daily,2024-07-29,2024-08-04,course completed
+P098,Dexamethasone,4 mg,daily,2023-01-30,2023-07-31,poor tolerance
+P098,Duloxetine,60 mg,daily,2014-04-09,,
+P099,Enalapril,10 mg,twice daily,2020-05-10,,
+P100,Citalopram,20 mg,daily,2019-01-18,2021-03-12,poor tolerance
+P100,Levothyroxine,75 mcg,daily,2019-08-03,,
+P100,Penicillin V,500 mg,four times daily,2024-01-30,2024-02-10,course completed
+P100,Oseltamivir,75 mg,twice daily,2024-05-13,2024-05-25,course completed

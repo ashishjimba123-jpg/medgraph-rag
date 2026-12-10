@@ -1,0 +1,101 @@
+name,class
+Lisinopril,ACE Inhibitor
+Enalapril,ACE Inhibitor
+Ramipril,ACE Inhibitor
+Captopril,ACE Inhibitor
+Losartan,ARB
+Valsartan,ARB
+Olmesartan,ARB
+Propranolol,Beta Blocker
+Metoprolol,Beta Blocker
+Atenolol,Beta Blocker
+Carvedilol,Beta Blocker
+Bisoprolol,Beta Blocker
+Amlodipine,Calcium Channel Blocker
+Diltiazem,Calcium Channel Blocker
+Verapamil,Calcium Channel Blocker
+Nifedipine,Calcium Channel Blocker
+Atorvastatin,Statin
+Simvastatin,Statin
+Rosuvastatin,Statin
+Pravastatin,Statin
+Metformin,Biguanide
+Glipizide,Sulfonylurea
+Glimepiride,Sulfonylurea
+Empagliflozin,SGLT2 Inhibitor
+Dapagliflozin,SGLT2 Inhibitor
+Sitagliptin,DPP-4 Inhibitor
+Liraglutide,GLP-1 Agonist
+Semaglutide,GLP-1 Agonist
+Insulin Glargine,Basal Insulin
+Insulin Detemir,Basal Insulin
+Ibuprofen,NSAID
+Naproxen,NSAID
+Aspirin,NSAID
+Diclofenac,NSAID
+Celecoxib,NSAID
+Ketorolac,NSAID
+Amoxicillin,Penicillin
+Penicillin V,Penicillin
+Ampicillin,Penicillin
+Cephalexin,Cephalosporin
+Cefuroxime,Cephalosporin
+Ceftriaxone,Cephalosporin
+Azithromycin,Macrolide
+Clarithromycin,Macrolide
+Erythromycin,Macrolide
+Ciprofloxacin,Fluoroquinolone
+Levofloxacin,Fluoroquinolone
+Doxycycline,Tetracycline
+Minocycline,Tetracycline
+Sulfamethoxazole,Sulfonamide
+Warfarin,Anticoagulant
+Apixaban,Anticoagulant
+Rivaroxaban,Anticoagulant
+Clopidogrel,Antiplatelet
+Ticagrelor,Antiplatelet
+Omeprazole,PPI
+Pantoprazole,PPI
+Esomeprazole,PPI
+Famotidine,H2 Blocker
+Sertraline,SSRI
+Fluoxetine,SSRI
+Citalopram,SSRI
+Escitalopram,SSRI
+Venlafaxine,SNRI
+Duloxetine,SNRI
+Amitriptyline,Tricyclic Antidepressant
+Diazepam,Benzodiazepine
+Lorazepam,Benzodiazepine
+Alprazolam,Benzodiazepine
+Tramadol,Opioid
+Codeine,Opioid
+Morphine,Opioid
+Oxycodone,Opioid
+Hydrocodone,Opioid
+Furosemide,Loop Diuretic
+Bumetanide,Loop Diuretic
+Hydrochlorothiazide,Thiazide Diuretic
+Chlorthalidone,Thiazide Diuretic
+Spironolactone,Potassium-Sparing Diuretic
+Albuterol,Beta-2 Agonist
+Salmeterol,Beta-2 Agonist
+Prednisone,Corticosteroid
+Dexamethasone,Corticosteroid
+Methylprednisolone,Corticosteroid
+Levothyroxine,Thyroid Hormone
+Gabapentin,Anticonvulsant
+Levetiracetam,Anticonvulsant
+Carbamazepine,Anticonvulsant
+Quetiapine,Antipsychotic
+Risperidone,Antipsychotic
+Olanzapine,Antipsychotic
+Cetirizine,Antihistamine
+Loratadine,Antihistamine
+Montelukast,Leukotriene Antagonist
+Alendronate,Bisphosphonate
+Acyclovir,Antiviral
+Oseltamivir,Antiviral
+Fluconazole,Antifungal
+Amiodarone,Antiarrhythmic
+Digoxin,Antiarrhythmic

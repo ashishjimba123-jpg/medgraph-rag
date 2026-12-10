@@ -1,0 +1,101 @@
+drug_a,drug_b,severity,effect
+Warfarin,Ibuprofen,major,increased bleeding risk
+Warfarin,Naproxen,major,increased bleeding risk
+Warfarin,Aspirin,major,increased bleeding risk
+Warfarin,Azithromycin,moderate,elevated INR
+Warfarin,Sertraline,moderate,increased bleeding risk
+Lisinopril,Spironolactone,major,hyperkalemia
+Lisinopril,Ibuprofen,moderate,reduced antihypertensive effect and kidney injury
+Furosemide,Ibuprofen,moderate,reduced diuretic effect
+Sertraline,Tramadol,major,serotonin syndrome
+Clopidogrel,Omeprazole,moderate,reduced antiplatelet effect
+Aspirin,Ibuprofen,moderate,reduced antiplatelet effect
+Lisinopril,Losartan,moderate,hyperkalemia and renal impairment
+Glipizide,Ciprofloxacin,moderate,dysglycemia
+Gabapentin,Oxycodone,major,respiratory depression
+Gabapentin,Hydrocodone,moderate,respiratory depression
+Warfarin,Ketorolac,major,increased bleeding risk
+Rivaroxaban,Carbamazepine,moderate,reduced anticoagulant effect
+Glipizide,Fluconazole,major,severe hypoglycemia
+Warfarin,Erythromycin,moderate,elevated INR
+Hydrochlorothiazide,Ibuprofen,moderate,reduced diuretic effect
+Lisinopril,Diclofenac,moderate,reduced antihypertensive effect and kidney injury
+Atorvastatin,Carbamazepine,moderate,reduced statin effect
+Losartan,Spironolactone,major,hyperkalemia
+Warfarin,Celecoxib,moderate,increased bleeding risk
+Rivaroxaban,Clopidogrel,major,increased bleeding risk
+Venlafaxine,Tramadol,major,serotonin syndrome
+Diazepam,Morphine,major,profound sedation and respiratory depression
+Glimepiride,Levofloxacin,moderate,dysglycemia
+Furosemide,Naproxen,moderate,reduced diuretic effect
+Quetiapine,Clarithromycin,moderate,QT prolongation
+Metoprolol,Fluoxetine,moderate,increased beta-blocker exposure
+Atorvastatin,Fluconazole,moderate,increased statin exposure
+Escitalopram,Clarithromycin,major,QT prolongation
+Metoprolol,Verapamil,major,bradycardia and heart block
+Apixaban,Naproxen,major,increased bleeding risk
+Ramipril,Spironolactone,major,hyperkalemia
+Apixaban,Ibuprofen,major,increased bleeding risk
+Clopidogrel,Aspirin,moderate,increased bleeding risk
+Escitalopram,Tramadol,major,serotonin syndrome
+Amiodarone,Diltiazem,moderate,bradycardia
+Alprazolam,Hydrocodone,major,profound sedation and respiratory depression
+Amitriptyline,Tramadol,major,serotonin syndrome
+Digoxin,Furosemide,moderate,hypokalemia raises digoxin toxicity
+Levofloxacin,Prednisone,moderate,tendon rupture risk
+Levothyroxine,Pantoprazole,moderate,reduced levothyroxine absorption
+Simvastatin,Diltiazem,moderate,increased statin exposure
+Rivaroxaban,Clarithromycin,major,increased anticoagulant exposure
+Lorazepam,Oxycodone,major,profound sedation and respiratory depression
+Insulin Glargine,Metoprolol,moderate,masked hypoglycemia symptoms
+Levothyroxine,Omeprazole,moderate,reduced levothyroxine absorption
+Warfarin,Escitalopram,moderate,increased bleeding risk
+Warfarin,Diclofenac,major,increased bleeding risk
+Warfarin,Doxycycline,moderate,elevated INR
+Apixaban,Clopidogrel,major,increased bleeding risk
+Apixaban,Diclofenac,major,increased bleeding risk
+Azithromycin,Amiodarone,major,QT prolongation
+Empagliflozin,Furosemide,moderate,volume depletion
+Atorvastatin,Diltiazem,moderate,increased statin exposure
+Atorvastatin,Clarithromycin,major,myopathy and rhabdomyolysis
+Metoprolol,Diltiazem,major,bradycardia and heart block
+Amiodarone,Metoprolol,moderate,bradycardia
+Enalapril,Spironolactone,major,hyperkalemia
+Warfarin,Fluconazole,major,elevated INR
+Fluoxetine,Amitriptyline,moderate,elevated tricyclic levels
+Glimepiride,Fluconazole,major,severe hypoglycemia
+Spironolactone,Sulfamethoxazole,moderate,hyperkalemia
+Carbamazepine,Clarithromycin,major,carbamazepine toxicity
+Diazepam,Oxycodone,major,profound sedation and respiratory depression
+Quetiapine,Lorazepam,moderate,additive sedation
+Warfarin,Citalopram,moderate,increased bleeding risk
+Dapagliflozin,Hydrochlorothiazide,moderate,volume depletion
+Warfarin,Ciprofloxacin,moderate,elevated INR
+Carbamazepine,Fluoxetine,moderate,altered carbamazepine levels
+Digoxin,Clarithromycin,moderate,digoxin toxicity
+Apixaban,Aspirin,major,increased bleeding risk
+Prednisone,Ibuprofen,moderate,increased GI bleeding risk
+Citalopram,Tramadol,major,serotonin syndrome
+Sertraline,Ibuprofen,moderate,increased GI bleeding risk
+Digoxin,Verapamil,major,digoxin toxicity and bradycardia
+Fluoxetine,Ibuprofen,moderate,increased GI bleeding risk
+Olanzapine,Diazepam,moderate,additive sedation
+Sertraline,Amitriptyline,moderate,serotonin syndrome risk
+Digoxin,Amiodarone,major,digoxin toxicity
+Gabapentin,Morphine,major,respiratory depression
+Losartan,Ibuprofen,moderate,reduced antihypertensive effect and kidney injury
+Warfarin,Clopidogrel,major,increased bleeding risk
+Warfarin,Fluoxetine,moderate,increased bleeding risk
+Apixaban,Carbamazepine,moderate,reduced anticoagulant effect
+Fluoxetine,Tramadol,major,serotonin syndrome
+Insulin Glargine,Propranolol,moderate,masked hypoglycemia symptoms
+Ciprofloxacin,Prednisone,moderate,tendon rupture risk
+Digoxin,Hydrochlorothiazide,moderate,hypokalemia raises digoxin toxicity
+Levofloxacin,Amiodarone,major,QT prolongation
+Codeine,Diazepam,major,profound sedation and respiratory depression
+Glipizide,Propranolol,moderate,masked hypoglycemia symptoms
+Carvedilol,Diltiazem,moderate,bradycardia
+Alendronate,Ibuprofen,moderate,increased GI irritation
+Simvastatin,Verapamil,moderate,increased statin exposure
+Simvastatin,Clarithromycin,major,myopathy and rhabdomyolysis
+Lisinopril,Naproxen,moderate,reduced antihypertensive effect and kidney injury

@@ -1,0 +1,406 @@
+patient_id,condition,status,date,ruled_out
+P001,Type 2 Diabetes,active,2015-04-12,0
+P001,Hypertension,active,2012-09-03,0
+P001,Chronic Kidney Disease Stage 4,active,2024-05-10,0
+P001,Asthma,,2025-03-02,1
+P002,Atrial Fibrillation,active,2019-11-20,0
+P002,Heart Failure,active,2021-02-14,0
+P002,Hypertension,active,2010-01-15,0
+P002,Peptic Ulcer Disease,resolved,2019-03-08,0
+P002,Type 2 Diabetes,,2025-01-20,1
+P003,Asthma,active,2012-06-01,0
+P003,Depression,active,2023-08-19,0
+P003,Type 2 Diabetes,,2025-02-11,1
+P004,Hyperlipidemia,active,2018-07-23,0
+P004,Myocardial Infarction,active,2023-03-30,0
+P004,Type 2 Diabetes,active,2020-10-05,0
+P004,Heart Failure,,2025-04-09,1
+P005,Hypertension,active,2022-12-12,0
+P005,Dementia,,2025-05-01,1
+P006,Hyperlipidemia,active,2010-04-08,0
+P006,Asthma,active,2003-01-09,0
+P006,Hypertension,active,2001-05-29,0
+P006,Osteoporosis,active,2014-10-27,0
+P006,Epilepsy,,2025-05-12,1
+P007,Peripheral Neuropathy,active,2010-08-08,0
+P007,Pancreatitis,resolved,2021-10-13,0
+P007,Urinary Tract Infection,resolved,2025-02-14,0
+P008,Hypertension,active,2023-10-28,0
+P008,Bipolar Disorder,active,2007-01-23,0
+P008,Peptic Ulcer Disease,resolved,2022-10-12,0
+P008,Type 2 Diabetes,,2025-09-01,1
+P009,COPD,active,2003-04-03,0
+P009,GERD,active,2000-06-01,0
+P009,Herpes Zoster,resolved,2025-07-30,0
+P010,Type 2 Diabetes,active,2004-10-19,0
+P010,Hypertension,active,2024-10-25,0
+P010,Epilepsy,,2025-09-11,1
+P011,Chronic Pain,active,2009-06-03,0
+P011,Obesity,active,2011-03-12,0
+P011,Chronic Kidney Disease Stage 4,active,2004-08-11,0
+P011,Acne Vulgaris,resolved,2025-07-27,0
+P011,Gout,,2024-08-30,1
+P011,Heart Failure,,2024-06-15,1
+P012,Osteoarthritis,active,2024-01-20,0
+P012,Coronary Artery Disease,active,2014-11-08,0
+P013,Rheumatoid Arthritis,active,2003-02-20,0
+P013,Atrial Fibrillation,active,2014-10-23,0
+P013,Influenza,resolved,2024-05-07,0
+P013,Candidiasis,resolved,2024-11-03,0
+P013,Depression,,2025-02-22,1
+P014,Hyperthyroidism,active,2004-03-10,0
+P014,COPD,,2024-07-22,1
+P015,Myocardial Infarction,active,2009-01-28,0
+P015,Obesity,active,2006-02-16,0
+P015,Pharyngitis,resolved,2024-12-01,0
+P015,Coronary Artery Disease,,2024-11-30,1
+P016,Type 2 Diabetes,active,2011-06-30,0
+P016,Benign Prostatic Hyperplasia,active,2016-07-18,0
+P016,Anxiety Disorder,active,2007-07-12,0
+P016,Herpes Zoster,resolved,2024-04-27,0
+P016,Candidiasis,resolved,2024-06-16,0
+P016,Heart Failure,,2025-08-15,1
+P017,COPD,active,2003-11-20,0
+P017,Hyperlipidemia,active,2012-07-05,0
+P017,Urinary Tract Infection,resolved,2025-04-20,0
+P017,Atrial Fibrillation,,2025-05-21,1
+P017,Asthma,,2024-11-28,1
+P018,Migraine,active,2021-11-28,0
+P018,Depression,active,2017-09-17,0
+P018,Candidiasis,resolved,2025-07-17,0
+P018,Epilepsy,,2025-04-09,1
+P019,Asthma,active,2005-08-30,0
+P019,Pancreatitis,active,2022-01-07,0
+P019,Migraine,active,2004-08-07,0
+P019,Stroke,,2025-05-05,1
+P020,Type 2 Diabetes,active,2023-07-29,0
+P020,Herpes Zoster,resolved,2025-09-02,0
+P020,Gout,,2025-01-24,1
+P021,Peptic Ulcer Disease,active,2008-11-15,0
+P021,Insomnia,active,2019-01-26,0
+P021,Dementia,,2024-06-01,1
+P022,Hypothyroidism,active,2014-06-16,0
+P022,Dementia,active,2011-03-26,0
+P023,Hypertension,active,2019-03-27,0
+P023,Hyperlipidemia,active,2021-02-10,0
+P023,Candidiasis,resolved,2025-02-14,0
+P024,Epilepsy,active,2019-01-17,0
+P025,Hypertension,active,2022-10-10,0
+P025,Chronic Pain,active,2011-12-26,0
+P025,Obesity,active,2000-02-12,0
+P025,Coronary Artery Disease,active,2012-09-08,0
+P025,Acne Vulgaris,resolved,2025-08-24,0
+P025,Heart Failure,,2025-07-05,1
+P025,Stroke,,2025-05-10,1
+P026,Obesity,active,2017-01-17,0
+P026,Allergic Rhinitis,active,2014-03-16,0
+P026,Acne Vulgaris,resolved,2025-07-08,0
+P027,Gout,active,2017-02-27,0
+P027,Type 2 Diabetes,active,2010-10-20,0
+P027,Hyperlipidemia,active,2022-04-28,0
+P027,Urinary Tract Infection,resolved,2025-04-17,0
+P027,Acne Vulgaris,resolved,2024-09-17,0
+P027,Epilepsy,,2025-04-21,1
+P027,Asthma,,2024-10-21,1
+P028,COPD,active,2021-08-29,0
+P028,Heart Failure,,2025-07-06,1
+P029,Hyperlipidemia,active,2007-10-25,0
+P029,Heart Failure,active,2011-11-26,0
+P029,Coronary Artery Disease,,2025-06-22,1
+P030,Chronic Pain,active,2024-09-24,0
+P030,Type 2 Diabetes,active,2009-08-23,0
+P030,Pharyngitis,resolved,2024-08-21,0
+P030,Atrial Fibrillation,,2025-02-12,1
+P030,Stroke,,2025-03-01,1
+P031,Osteoarthritis,active,2016-03-19,0
+P031,Hyperlipidemia,active,2018-12-05,0
+P031,Influenza,resolved,2024-10-12,0
+P031,Pneumonia,resolved,2025-08-10,0
+P031,Atrial Fibrillation,,2025-07-28,1
+P032,Heart Failure,active,2023-02-02,0
+P032,Urinary Tract Infection,resolved,2025-01-13,0
+P032,Atrial Fibrillation,,2025-08-04,1
+P033,Depression,active,2002-01-14,0
+P033,Gout,active,2009-11-21,0
+P033,Herpes Zoster,resolved,2024-02-26,0
+P034,Migraine,active,2022-06-06,0
+P034,Candidiasis,resolved,2025-03-03,0
+P034,Type 2 Diabetes,,2025-02-18,1
+P035,Insomnia,active,2004-08-11,0
+P035,Atrial Fibrillation,active,2006-07-27,0
+P035,Osteoarthritis,active,2011-06-25,0
+P035,Type 2 Diabetes,active,2008-11-06,0
+P035,Heart Failure,,2024-06-30,1
+P036,Hypertension,active,2003-10-13,0
+P036,Chronic Kidney Disease Stage 4,active,2022-08-19,0
+P036,Coronary Artery Disease,active,2007-09-28,0
+P036,Stroke,,2025-03-25,1
+P037,Atrial Fibrillation,active,2006-12-13,0
+P037,Insomnia,active,2003-06-18,0
+P037,Type 2 Diabetes,active,2013-04-08,0
+P037,Deep Vein Thrombosis,active,2004-07-15,0
+P037,Acne Vulgaris,resolved,2025-06-23,0
+P037,Herpes Zoster,resolved,2024-02-08,0
+P037,Depression,,2024-05-14,1
+P038,Hypertension,active,2022-12-21,0
+P038,Acne Vulgaris,resolved,2024-10-18,0
+P038,Pneumonia,resolved,2024-03-26,0
+P038,Hypothyroidism,,2025-04-05,1
+P039,Type 2 Diabetes,active,2012-11-13,0
+P039,Candidiasis,resolved,2024-05-22,0
+P039,Stroke,,2024-01-06,1
+P039,Dementia,,2024-03-22,1
+P040,Rheumatoid Arthritis,active,2003-01-13,0
+P040,Hypertension,active,2023-08-06,0
+P040,Intracranial Hemorrhage,active,2024-05-28,0
+P040,Acne Vulgaris,resolved,2025-07-21,0
+P040,Herpes Zoster,resolved,2024-01-21,0
+P040,Coronary Artery Disease,,2025-01-31,1
+P040,Asthma,,2025-01-17,1
+P041,Angina,active,2024-05-11,0
+P041,Anxiety Disorder,active,2021-03-27,0
+P041,Deep Vein Thrombosis,resolved,2008-07-28,0
+P041,Influenza,resolved,2024-02-18,0
+P041,Hypothyroidism,,2024-05-07,1
+P042,Hypertension,active,2013-09-30,0
+P042,Gout,active,2020-01-01,0
+P042,Candidiasis,resolved,2024-06-19,0
+P042,Pharyngitis,resolved,2025-03-30,0
+P042,Coronary Artery Disease,,2024-02-13,1
+P043,Migraine,active,2016-09-08,0
+P043,Hypothyroidism,active,2019-11-30,0
+P043,Gout,active,2003-06-13,0
+P043,Benign Prostatic Hyperplasia,active,2006-03-05,0
+P043,Influenza,resolved,2024-11-17,0
+P043,Pharyngitis,resolved,2024-10-12,0
+P043,Type 2 Diabetes,,2024-01-27,1
+P044,Osteoporosis,active,2016-11-27,0
+P044,Herpes Zoster,resolved,2024-08-17,0
+P045,Deep Vein Thrombosis,resolved,2022-04-02,0
+P045,Osteoporosis,active,2014-03-09,0
+P045,Pneumonia,resolved,2024-11-20,0
+P045,Urinary Tract Infection,resolved,2024-03-16,0
+P045,Coronary Artery Disease,,2025-06-13,1
+P045,Dementia,,2024-12-18,1
+P046,Bipolar Disorder,active,2006-12-01,0
+P046,Anxiety Disorder,active,2007-09-05,0
+P046,Type 2 Diabetes,active,2015-02-22,0
+P046,Pneumonia,resolved,2024-03-24,0
+P046,Acne Vulgaris,resolved,2024-02-16,0
+P046,Depression,,2024-08-03,1
+P047,Type 2 Diabetes,active,2007-03-01,0
+P047,Hypertension,active,2014-09-08,0
+P047,Cirrhosis,active,2014-01-10,0
+P047,Anxiety Disorder,active,2008-07-07,0
+P047,Gout,,2025-05-25,1
+P047,Stroke,,2024-11-11,1
+P048,Hypertension,active,2024-04-01,0
+P048,GERD,active,2023-07-02,0
+P048,Epilepsy,,2025-09-19,1
+P049,Hyperthyroidism,active,2006-08-18,0
+P049,Peripheral Neuropathy,active,2010-11-12,0
+P050,COPD,active,2017-11-19,0
+P050,Herpes Zoster,resolved,2024-12-16,0
+P050,Depression,,2024-09-27,1
+P051,Rheumatoid Arthritis,active,2015-06-25,0
+P051,Heart Failure,active,2006-07-27,0
+P051,Intracranial Hemorrhage,active,2013-01-10,0
+P051,Type 2 Diabetes,,2024-12-20,1
+P052,Type 2 Diabetes,active,2021-05-03,0
+P052,Long QT Syndrome,active,2021-06-01,0
+P052,Intracranial Hemorrhage,active,2008-12-11,0
+P052,Hyperlipidemia,active,2012-11-19,0
+P052,Influenza,resolved,2024-03-01,0
+P053,Type 2 Diabetes,active,2018-03-10,0
+P053,Obesity,active,2019-03-09,0
+P053,Influenza,resolved,2025-02-14,0
+P053,Pneumonia,resolved,2024-04-07,0
+P053,COPD,,2025-05-03,1
+P054,Depression,active,2016-10-04,0
+P054,Deep Vein Thrombosis,resolved,2024-08-20,0
+P054,Acne Vulgaris,resolved,2025-07-04,0
+P054,COPD,,2025-09-02,1
+P055,Obesity,active,2021-08-25,0
+P055,Hypertension,active,2019-03-30,0
+P055,Gout,,2025-09-04,1
+P056,Bipolar Disorder,active,2006-06-23,0
+P056,Hyperlipidemia,active,2020-10-08,0
+P056,Asthma,active,2002-08-02,0
+P056,Pharyngitis,resolved,2025-07-24,0
+P056,Acne Vulgaris,resolved,2025-06-26,0
+P056,Coronary Artery Disease,,2024-09-05,1
+P057,Coronary Artery Disease,active,2010-09-26,0
+P057,Influenza,resolved,2025-01-24,0
+P057,Acne Vulgaris,resolved,2025-04-22,0
+P057,Hypothyroidism,,2024-09-24,1
+P058,Angina,active,2022-01-02,0
+P058,Atrial Fibrillation,active,2020-09-02,0
+P058,GERD,active,2007-07-19,0
+P058,Depression,active,2015-10-19,0
+P058,Gout,,2025-05-15,1
+P059,Allergic Rhinitis,active,2008-01-16,0
+P059,Osteoarthritis,active,2004-10-19,0
+P059,Chronic Pain,active,2004-04-27,0
+P059,Urinary Tract Infection,resolved,2024-07-15,0
+P059,Acne Vulgaris,resolved,2025-06-23,0
+P059,Epilepsy,,2024-09-30,1
+P060,Peptic Ulcer Disease,resolved,2021-03-07,0
+P060,Rheumatoid Arthritis,active,2021-08-22,0
+P060,Epilepsy,,2024-01-17,1
+P061,Hyperlipidemia,active,2014-05-26,0
+P061,Asthma,,2025-02-09,1
+P062,Angina,active,2024-09-03,0
+P062,Hyperlipidemia,active,2001-03-16,0
+P062,Deep Vein Thrombosis,active,2020-09-15,0
+P062,Type 2 Diabetes,active,2009-05-27,0
+P062,Acne Vulgaris,resolved,2024-10-25,0
+P063,Depression,active,2024-06-27,0
+P063,Gout,active,2020-03-23,0
+P063,Asthma,,2025-05-09,1
+P064,Rheumatoid Arthritis,active,2010-12-10,0
+P064,Type 2 Diabetes,active,2023-02-23,0
+P064,Atrial Fibrillation,,2025-07-27,1
+P065,Hypothyroidism,active,2017-08-10,0
+P065,Pneumonia,resolved,2024-12-26,0
+P065,Influenza,resolved,2025-04-13,0
+P065,Depression,,2024-10-31,1
+P066,Hyperthyroidism,active,2008-10-01,0
+P066,Obesity,active,2017-03-22,0
+P066,Benign Prostatic Hyperplasia,active,2025-03-10,0
+P066,Depression,active,2022-09-03,0
+P066,Pharyngitis,resolved,2025-05-18,0
+P066,Coronary Artery Disease,,2024-06-20,1
+P066,Dementia,,2024-03-25,1
+P067,Hypertension,active,2003-11-26,0
+P067,Atrial Fibrillation,active,2019-09-11,0
+P067,COPD,,2025-08-25,1
+P068,Peptic Ulcer Disease,active,2005-09-09,0
+P068,Heart Failure,,2024-11-25,1
+P069,Depression,active,2023-01-20,0
+P070,Dementia,active,2002-01-22,0
+P070,GERD,active,2004-06-19,0
+P070,Pneumonia,resolved,2024-05-07,0
+P070,Coronary Artery Disease,,2025-04-12,1
+P071,Hyperlipidemia,active,2000-01-18,0
+P071,Gout,active,2009-07-28,0
+P071,GERD,active,2021-05-22,0
+P071,Dementia,,2024-08-19,1
+P072,Hypothyroidism,active,2010-05-12,0
+P072,Influenza,resolved,2024-08-06,0
+P072,Coronary Artery Disease,,2025-09-22,1
+P073,GERD,active,2002-06-13,0
+P073,Asthma,active,2010-09-26,0
+P073,Pharyngitis,resolved,2024-04-25,0
+P073,Stroke,,2025-08-31,1
+P074,Anxiety Disorder,active,2022-06-23,0
+P074,Osteoarthritis,active,2018-08-20,0
+P074,Candidiasis,resolved,2025-02-15,0
+P075,Rheumatoid Arthritis,active,2000-07-26,0
+P075,Osteoarthritis,active,2006-02-26,0
+P075,Type 2 Diabetes,active,2000-07-04,0
+P075,Atrial Fibrillation,,2025-06-13,1
+P075,Gout,,2024-09-22,1
+P076,Type 2 Diabetes,active,2001-08-02,0
+P076,Long QT Syndrome,active,2024-10-19,0
+P076,Urinary Tract Infection,resolved,2024-11-25,0
+P076,Coronary Artery Disease,,2024-11-23,1
+P077,GERD,active,2024-07-07,0
+P077,Asthma,,2025-02-23,1
+P078,Anxiety Disorder,active,2016-09-15,0
+P078,Osteoporosis,active,2020-07-25,0
+P079,Type 2 Diabetes,active,2020-11-26,0
+P079,Hyperlipidemia,active,2014-02-01,0
+P079,Pneumonia,resolved,2025-07-02,0
+P079,Hypothyroidism,,2025-04-07,1
+P080,Osteoarthritis,active,2011-08-11,0
+P080,Hyperthyroidism,active,2003-05-13,0
+P081,Hypothyroidism,active,2021-06-27,0
+P081,Osteoarthritis,active,2002-09-26,0
+P081,Depression,active,2003-12-08,0
+P081,Dementia,active,2012-07-19,0
+P081,Urinary Tract Infection,resolved,2025-03-05,0
+P081,Gout,,2024-09-12,1
+P082,Hypertension,active,2009-11-03,0
+P082,Acne Vulgaris,resolved,2024-12-29,0
+P082,Pharyngitis,resolved,2024-06-26,0
+P082,COPD,,2025-08-29,1
+P083,Peptic Ulcer Disease,resolved,2006-05-09,0
+P083,Allergic Rhinitis,active,2004-12-22,0
+P083,COPD,active,2023-08-10,0
+P083,Pneumonia,resolved,2025-01-17,0
+P083,Dementia,,2024-12-10,1
+P083,Type 2 Diabetes,,2024-11-05,1
+P084,Hypertension,active,2017-07-25,0
+P084,GERD,active,2025-06-15,0
+P084,Gout,,2024-11-21,1
+P085,Hyperlipidemia,active,2017-04-24,0
+P085,Hypertension,active,2019-08-28,0
+P085,Type 2 Diabetes,active,2018-10-28,0
+P085,Stroke,,2024-12-25,1
+P085,Coronary Artery Disease,,2025-07-13,1
+P086,Type 2 Diabetes,active,2016-03-08,0
+P086,Heart Failure,,2025-09-06,1
+P086,Epilepsy,,2025-05-06,1
+P087,Chronic Pain,active,2023-04-15,0
+P087,Urinary Tract Infection,resolved,2024-03-03,0
+P087,Herpes Zoster,resolved,2025-01-31,0
+P087,Stroke,,2025-05-01,1
+P087,Dementia,,2025-08-09,1
+P088,Stroke,active,2011-07-27,0
+P088,Deep Vein Thrombosis,resolved,2003-01-02,0
+P088,Hyperthyroidism,active,2003-11-26,0
+P088,Herpes Zoster,resolved,2025-02-10,0
+P088,Hypothyroidism,,2025-06-16,1
+P089,Depression,active,2009-11-03,0
+P089,Osteoarthritis,active,2012-11-11,0
+P089,Pharyngitis,resolved,2024-05-27,0
+P089,Asthma,,2024-12-05,1
+P089,Atrial Fibrillation,,2024-08-31,1
+P090,Depression,active,2016-10-09,0
+P090,Schizophrenia,active,2002-07-09,0
+P090,Acne Vulgaris,resolved,2024-03-08,0
+P090,Urinary Tract Infection,resolved,2024-11-14,0
+P090,Heart Failure,,2025-08-05,1
+P090,Stroke,,2024-01-30,1
+P091,GERD,active,2017-05-04,0
+P091,Osteoarthritis,active,2002-03-24,0
+P091,Hyperlipidemia,active,2007-04-23,0
+P091,Acne Vulgaris,resolved,2024-08-14,0
+P091,Urinary Tract Infection,resolved,2024-08-18,0
+P091,Hypothyroidism,,2025-02-23,1
+P092,Osteoarthritis,active,2011-09-18,0
+P092,Obesity,active,2013-05-27,0
+P092,Stroke,,2024-09-03,1
+P093,Depression,active,2016-01-30,0
+P093,Angina,active,2022-10-03,0
+P093,Acne Vulgaris,resolved,2024-06-23,0
+P093,Hypothyroidism,,2024-04-09,1
+P094,Migraine,active,2021-03-07,0
+P094,Osteoarthritis,active,2008-09-22,0
+P094,Pneumonia,resolved,2025-01-25,0
+P094,Candidiasis,resolved,2025-06-26,0
+P094,Atrial Fibrillation,,2024-02-25,1
+P095,Hyperlipidemia,active,2007-07-25,0
+P095,Acne Vulgaris,resolved,2025-05-16,0
+P095,Urinary Tract Infection,resolved,2024-03-31,0
+P095,Gout,,2025-03-20,1
+P096,Hypertension,active,2023-05-04,0
+P096,Benign Prostatic Hyperplasia,active,2023-07-06,0
+P096,Anxiety Disorder,active,2015-02-26,0
+P096,Candidiasis,resolved,2024-05-17,0
+P096,Coronary Artery Disease,,2025-01-02,1
+P097,Gout,active,2017-01-21,0
+P097,Coronary Artery Disease,active,2005-07-17,0
+P097,Influenza,resolved,2024-06-05,0
+P097,Pharyngitis,resolved,2024-07-29,0
+P098,Chronic Kidney Disease Stage 4,active,2010-07-09,0
+P098,Rheumatoid Arthritis,active,2000-02-14,0
+P098,Depression,active,2000-07-27,0
+P099,Hypertension,active,2006-03-17,0
+P099,Epilepsy,,2025-03-24,1
+P100,Depression,active,2019-08-27,0
+P100,Hypothyroidism,active,2008-02-17,0
+P100,Pharyngitis,resolved,2024-01-30,0
+P100,Influenza,resolved,2024-05-13,0
+P100,Stroke,,2025-02-25,1
+P100,Type 2 Diabetes,,2025-03-27,1

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedGraph-RAG</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.30.2/cytoscape.min.js"></script>
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--fg:#0f172a;--mut:#64748b;--bd:#e2e8f0;--ac:#2563eb;--code:#f1f5f9}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#111a2e;--fg:#e5e7eb;--mut:#94a3b8;--bd:#1f2a44;--ac:#60a5fa;--code:#0b1324}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px 24px;background:var(--card);border-bottom:1px solid var(--bd)}
+h1{font-size:18px;margin:0}h1 small{display:block;font-weight:400;color:var(--mut);font-size:12px}
+main{max-width:1200px;margin:0 auto;padding:18px 24px 48px}
+select,input[type=text],textarea,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:8px 10px}
+button{cursor:pointer}button.primary{background:var(--ac);border-color:var(--ac);color:#fff}button:disabled{opacity:.5}
+nav{display:flex;gap:6px;margin-bottom:14px}nav button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 16px;margin-bottom:14px}
+.card h3{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row input[type=text]{flex:1;min-width:240px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 0}.chip{font-size:12px;padding:3px 10px;border-radius:999px;cursor:pointer}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:14px}@media(max-width:900px){.grid{grid-template-columns:1fr}}
+pre,code{background:var(--code);border-radius:6px;font:12px/1.5 ui-monospace,Menlo,Consolas,monospace}
+pre{padding:8px 10px;overflow:auto;white-space:pre-wrap;word-break:break-word;margin:4px 0}
+.ans{white-space:pre-wrap;font-size:15px}.cite{color:var(--ac);font-weight:600;text-decoration:none;margin-left:2px}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:600;color:#111}
+.ok{background:#bbf7d0}.bad{background:#fecaca}.warn{background:#fde68a}.info{background:#bfdbfe}
+.step{border-left:3px solid var(--bd);padding:2px 0 2px 10px;margin:6px 0;font-size:13px}
+.step.error{border-color:#ef4444}.step.repair{border-color:#f59e0b}.step.ok{border-color:#22c55e}
+#cy,#cyBig{height:360px;border:1px solid var(--bd);border-radius:8px}#cyBig{height:560px}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--bd);vertical-align:top}
+th{font-size:12px;color:var(--mut)}textarea{width:100%;min-height:120px}.mut{color:var(--mut)}.hide{display:none}
+.stat{font-size:26px;font-weight:700}.stats{display:flex;gap:28px;flex-wrap:wrap}
+#drows tr{cursor:pointer}#drows tr:hover{background:var(--code)}
+details summary{cursor:pointer;color:var(--mut)}
+</style>
+</head>
+<body>
+<header>
+  <h1>MedGraph-RAG<small>Dynamic knowledge-graph verification for clinical LLMs &middot; synthetic data only</small></h1>
+  <div class="row"><label for="pat" class="mut">Patient</label><input type="text" id="pfilter" placeholder="filter by name or ID" style="width:170px"><select id="pat" style="max-width:260px"></select><span id="gstat" class="mut"></span></div>
+</header>
+<main>
+<nav>
+  <button data-tab="patients">Patients</button><button data-tab="ask" class="on">Ask</button><button data-tab="verify">Verify an LLM summary</button>
+  <button data-tab="graph">Patient graph</button><button data-tab="bench">Benchmark</button>
+</nav>
+
+<section id="patients" class="hide">
+  <div class="card"><div class="row"><input type="text" id="dfilter" placeholder="Search all patients by name, ID, sex..."><span class="mut" id="dcount"></span></div>
+    <p class="mut" style="margin:8px 0 0">Click a row to select that patient and jump to the Ask tab.</p></div>
+  <div class="card" style="overflow:auto"><table><thead><tr><th>ID</th><th>Name</th><th>Age</th><th>Sex</th><th>Conditions</th><th>Ruled out</th><th>Meds</th><th>Allergies</th><th>Labs</th></tr></thead><tbody id="drows"></tbody></table></div>
+</section>
+
+<section id="ask">
+  <div class="card">
+    <div class="row"><input type="text" id="q" placeholder="Ask about this patient&hellip;">
+      <button class="primary" id="askBtn">Ask</button></div>
+    <label class="mut"><input type="checkbox" id="fault"> Inject a faulty draft query (demo the self-correction loop)</label>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div id="askOut" class="hide">
+    <div class="grid"><div>
+      <div class="card"><h3>Graph-grounded answer <span id="intent" class="pill info"></span></h3><div class="ans" id="ans"></div></div>
+      <div class="card"><h3>Cypher &amp; self-correction</h3><div id="queries"></div></div>
+      <div class="card"><h3>Baseline: vector-style RAG (no patient filter)</h3><div id="base"></div></div>
+    </div><div>
+      <div class="card"><h3>Evidence lineage <span class="mut">(click a [n] citation)</span></h3><div id="cy"></div><div id="paths" style="margin-top:8px"></div></div>
+    </div></div>
+  </div>
+</section>
+
+<section id="verify" class="hide">
+  <div class="card">
+    <p class="mut" style="margin-top:0">Paste text written by an LLM. Each claim is extracted, checked against this patient's graph with Cypher, and labelled supported, contradicted or unsupported.</p>
+    <textarea id="vtext"></textarea>
+    <div class="row" style="margin-top:8px"><button id="loadSample">Load sample LLM summary</button><button class="primary" id="vBtn">Verify claims</button></div>
+  </div>
+  <div id="vOut" class="hide"><div class="card"><div class="stats" id="vsum"></div></div>
+    <div class="card"><table><thead><tr><th>Status</th><th>Claim</th><th>Graph evidence</th></tr></thead><tbody id="vrows"></tbody></table></div></div>
+</section>
+
+<section id="graph" class="hide"><div class="card"><h3>Patient knowledge graph</h3><div id="cyBig"></div>
+  <p class="mut" id="legend"></p></div></section>
+
+<section id="bench" class="hide">
+  <div class="card"><button class="primary" id="bBtn">Run benchmark</button> <span class="mut" id="bnote"></span><div class="stats" id="bsum" style="margin-top:10px"></div></div>
+  <div class="card hide" id="bCard"><table><thead><tr><th>Patient</th><th>Question</th><th>Graph</th><th>Baseline (blind)</th><th>Baseline (patient-filtered)</th></tr></thead><tbody id="brows"></tbody></table></div>
+</section>
+</main>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+async function api(p,body){const r=await fetch(p,body?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}:{});
+  if(!r.ok)throw new Error(await r.text());return r.json();}
+const pill=(c,t)=>`<span class="pill ${c}">${esc(t)}</span>`;
+const _unused=["What medications is she taking?","Is she still taking Metformin?","Can she take amoxicillin?","Is ibuprofen safe?","Can she have tramadol?","Does she have asthma?","What was she taking on 2024-06-01?","What is her latest HbA1c?","Which conditions does she have?","What's the weather like today?"];
+const COL={Patient:"#2563eb",Drug:"#16a34a",DrugClass:"#0d9488",Condition:"#ea580c",Lab:"#7c3aed"};
+let cy=null,cyBig=null,lastEv=[];
+
+function draw(el,g){
+  if(!window.cytoscape){el.textContent="Graph library failed to load (needs internet access to cdnjs).";return null}
+  const fg=getComputedStyle(document.body).color;
+  return cytoscape({container:el,
+    elements:[...g.nodes.map(n=>({data:{id:n.id,label:n.name,kind:n.label}})),...g.edges.map(e=>({data:{id:e.id,source:e.source,target:e.target,label:e.type}}))],
+    style:[{selector:"node",style:{label:"data(label)","background-color":e=>COL[e.data("kind")]||"#888",color:fg,"font-size":10,"text-valign":"bottom","text-margin-y":3,width:22,height:22}},
+      {selector:"edge",style:{label:"data(label)","font-size":8,color:fg,"curve-style":"bezier","target-arrow-shape":"triangle","line-color":"#94a3b8","target-arrow-color":"#94a3b8",width:1.5,"text-rotation":"autorotate"}},
+      {selector:".hl",style:{"line-color":"#e11d48","target-arrow-color":"#e11d48","border-width":3,"border-color":"#e11d48",width:3}}],
+    layout:{name:"cose",animate:false,padding:20}});
+}
+function highlight(cyi,ev){if(!cyi)return;cyi.elements().removeClass("hl");
+  ev.nodes.forEach(n=>cyi.getElementById(n.id).addClass("hl"));ev.edges.forEach(e=>cyi.getElementById(e.id).addClass("hl"));}
+
+// ---------- tabs / patients
+function show(tab){$$("nav button").forEach(x=>x.classList.toggle("on",x.dataset.tab===tab));
+  $$("main section").forEach(s=>s.classList.toggle("hide",s.id!==tab));}
+$$("nav button").forEach(b=>b.onclick=async()=>{show(b.dataset.tab);if(b.dataset.tab==="graph")await showGraph();});
+const pid=()=>$("#pat").value;
+let PATS=[];
+const match=(p,t)=>!t||`${p.id} ${p.name} ${p.age} ${p.sex}`.toLowerCase().includes(t.toLowerCase());
+function fillSelect(keep){const t=$("#pfilter").value.trim(),list=PATS.filter(p=>match(p,t)),cur=keep||pid();
+  $("#pat").innerHTML=list.map(p=>`<option value="${esc(p.id)}" ${p.id===cur?"selected":""}>${esc(p.id)} · ${esc(p.name)} (${p.age}${esc(p.sex)})</option>`).join("");}
+function fillDirectory(){const t=$("#dfilter").value.trim(),list=PATS.filter(p=>match(p,t));
+  $("#dcount").textContent=`${list.length} of ${PATS.length} patients`;
+  $("#drows").innerHTML=list.map(p=>`<tr data-id="${esc(p.id)}"><td>${esc(p.id)}</td><td>${esc(p.name)}</td><td>${p.age}</td><td>${esc(p.sex)}</td><td>${p.conditions}</td><td>${p.ruled_out}</td><td>${p.medications}</td><td>${p.allergies}</td><td>${p.labs}</td></tr>`).join("");
+  $$("#drows tr").forEach(r=>r.onclick=()=>{selectPatient(r.dataset.id);show("ask");});}
+async function loadChips(){const d=await api("/api/suggest/"+pid());
+  $("#chips").innerHTML=d.questions.map(q=>`<span class="chip pill info" data-q="${esc(q)}">${esc(q)}</span>`).join("");
+  $$(".chip").forEach(c=>c.onclick=()=>{$("#q").value=c.dataset.q;ask();});
+  $("#q").value=d.questions[0];}
+function selectPatient(id){$("#pfilter").value="";fillSelect(id);onPatient();}
+function onPatient(){$("#askOut").classList.add("hide");$("#vOut").classList.add("hide");$("#vtext").value="";
+  loadChips();if(!$("#graph").classList.contains("hide"))showGraph();}
+async function init(){
+  const d=await api("/api/patients");PATS=d.patients;
+  $("#gstat").textContent=`${PATS.length} patients · ${d.nodes} nodes · ${d.edges} edges`;
+  fillSelect(PATS[0].id);fillDirectory();await loadChips();
+  $("#pfilter").oninput=()=>{fillSelect();if(pid())onPatient();};
+  $("#pat").onchange=onPatient;$("#dfilter").oninput=fillDirectory;
+}
+async function showGraph(){const g=await api("/api/graph/"+pid());cyBig=draw($("#cyBig"),g);
+  $("#legend").innerHTML=Object.entries(COL).map(([k,c])=>`<span style="color:${c}">&#9679;</span> ${k}`).join(" &nbsp; ");}
+
+// ---------- ask
+async function ask(){
+  const q=$("#q").value.trim();if(!q)return;$("#askBtn").disabled=true;
+  try{
+    const r=await api("/api/ask",{patient_id:pid(),question:q,inject_fault:$("#fault").checked});
+    lastEv=r.evidence;$("#askOut").classList.remove("hide");
+    $("#intent").textContent=r.answer.abstained?"abstained":r.intent;$("#intent").className="pill "+(r.answer.abstained?"warn":"info");
+    $("#ans").innerHTML=esc(r.answer.text).replace(/\[(\d+)\]/g,'<a href="#" class="cite" data-n="$1">[$1]</a>');
+    $$(".cite").forEach(a=>a.onclick=e=>{e.preventDefault();const ev=lastEv[a.dataset.n-1];highlight(cy,ev);
+      $("#paths").innerHTML=`<b>[${ev.ref}]</b> `+ev.path.map(p=>`<code>${esc(p)}</code>`).join(" ")});
+    $("#paths").innerHTML=r.evidence.length?"":'<span class="mut">No graph path was used (abstained or nothing found).</span>';
+    $("#queries").innerHTML=r.queries.length?r.queries.map(qr=>`<details ${r.queries.length<3||qr.trace.some(s=>s.type==="repair")?"open":""}>
+      <summary>${esc(qr.name)} ${qr.trace.some(s=>s.type==="repair")?pill("warn","self-corrected"):""} ${pill(qr.rows.length?"ok":"info",qr.rows.length+" row(s)")}</summary>
+      ${qr.draft!==qr.final?`<div class="mut">Draft query</div><pre>${esc(qr.draft)}</pre>`:""}
+      <div class="mut">Executed query</div><pre>${esc(qr.final)}</pre>
+      ${qr.trace.map(s=>`<div class="step ${s.type}"><b>${esc(s.type)}</b> ${esc(s.detail)}</div>`).join("")}</details>`).join(""):'<span class="mut">No query was generated.</span>';
+    const b=r.baseline;
+    $("#base").innerHTML=`<div>${esc(b.answer)}</div>`+(b.foreign_hits?`<p>${pill("bad",b.foreign_hits+" of "+b.hits.length+" retrieved chunks belong to other patients")}</p>`:"")+
+      `<details><summary>Top retrieved chunks</summary>${b.hits.map(h=>`<div class="step ${h.same_patient?"ok":"error"}">${esc(h.text)} <span class="mut">(${h.patient_id}, score ${h.score})</span></div>`).join("")}</details>`;
+    await new Promise(r=>setTimeout(r));cy=draw($("#cy"),r.graph);
+  }catch(e){alert(e.message)}finally{$("#askBtn").disabled=false}
+}
+$("#askBtn").onclick=ask;$("#q").onkeydown=e=>{if(e.key==="Enter")ask()};
+
+// ---------- verify
+$("#loadSample").onclick=async()=>{$("#vtext").value=(await api("/api/sample/"+pid())).text};
+$("#vBtn").onclick=async()=>{
+  const text=$("#vtext").value.trim();if(!text)return;$("#vBtn").disabled=true;
+  try{const r=await api("/api/verify",{patient_id:pid(),text});const s=r.summary;
+    $("#vOut").classList.remove("hide");
+    $("#vsum").innerHTML=[["Claims",s.total],["Supported",s.supported],["Contradicted",s.contradicted],["Unsupported",s.unsupported],["Hallucination rate",Math.round(s.hallucination_rate*100)+"%"]]
+      .map(([k,v])=>`<div><div class="stat">${v}</div><div class="mut">${k}</div></div>`).join("");
+    const C={supported:"ok",contradicted:"bad",unsupported:"warn"};
+    $("#vrows").innerHTML=r.claims.map(c=>`<tr><td>${pill(C[c.status],c.status)}</td><td><b>${esc(c.claim)}</b><div class="mut">${esc(c.sentence)}</div></td>
+      <td>${esc(c.reason)}<details><summary>Cypher &amp; paths</summary>${c.cypher.map(q=>`<pre>${esc(q)}</pre>`).join("")}${c.evidence.flatMap(e=>e.path).map(p=>`<code>${esc(p)}</code>`).join(" ")}</details></td></tr>`).join("");
+  }catch(e){alert(e.message)}finally{$("#vBtn").disabled=false}
+};
+
+// ---------- benchmark
+$("#bBtn").onclick=async()=>{$("#bBtn").disabled=true;
+  try{const b=await api("/api/benchmark"),pc=n=>Math.round(100*n/b.total)+"%";
+    $("#bnote").textContent=b.note;$("#bCard").classList.remove("hide");
+    $("#bsum").innerHTML=[["MedGraph-RAG",b.graph_correct],["Vector RAG (patient-filtered)",b.baseline_filtered_correct],["Vector RAG (patient-blind)",b.baseline_blind_correct]]
+      .map(([k,v])=>`<div><div class="stat">${v}/${b.total} <small class="mut">${pc(v)}</small></div><div class="mut">${k}</div></div>`).join("");
+    const m=v=>pill(v?"ok":"bad",v?"correct":"wrong");
+    $("#brows").innerHTML=b.rows.map(r=>`<tr><td>${r.patient}</td><td>${esc(r.question)}${r.expect_abstain?' <span class="mut">(should abstain)</span>':""}</td><td>${m(r.graph_ok)}</td><td>${m(r.baseline_blind_ok)}</td><td>${m(r.baseline_filtered_ok)}</td></tr>`).join("");
+  }catch(e){alert(e.message)}finally{$("#bBtn").disabled=false}};
+
+init();
+</script>
+</body>
+</html>
